@@ -1,0 +1,61 @@
+/* Yeni Geri Sayým Bölümü CSS */
+#countdown {
+    text-align: center;
+    padding: 3em 1em;
+    background-color: #fdf5f5; /* Çok hafif pembe arka plan */
+    margin: 3em auto;
+    max-width: 900px;
+    border-radius: 20px;
+    /* Kalp atýþý efektine uygun romantik gölge */
+    box-shadow: 0 0 20px rgba(226, 125, 130, 0.4); 
+    border: 2px solid #f8d7da;
+    transition: all 0.5s ease;
+}
+
+#countdown h2 {
+    color: #c95d63;
+    font-size: 2.5em;
+    margin-bottom: 1em;
+}
+
+#countdown-display {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 2em;
+    flex-wrap: wrap;
+}
+
+.sayac-parcasi {
+    background: linear-gradient(135deg, #e27d82, #c95d63); /* Kademeli pembe renk */
+    color: #fff;
+    padding: 1.5em 1em;
+    border-radius: 15px;
+    min-width: 90px;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s;
+}
+
+.sayac-parcasi:hover {
+    transform: scale(1.05); /* Üzerine gelince büyüme */
+}
+
+.sayac-parcasi span {
+    display: block;
+    font-size: 3.5em; /* Sayýyý büyüttük */
+    font-weight: 700;
+    line-height: 1;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.sayac-parcasi small {
+    display: block;
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+.ozel-not {
+    color: #888;
+    font-style: italic;
+    font-size: 1.2em;
+}
